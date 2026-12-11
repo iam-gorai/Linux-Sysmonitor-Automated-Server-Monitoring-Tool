@@ -1,0 +1,6 @@
+[Unit]
+Description=Linux Sysmonitor - Server Health Check
+
+[Service]
+Type=oneshot
+ExecStart=/path/to/linux-sysmonitor/monitor.sh
